@@ -1,0 +1,17 @@
+{
+  "name": "E-SPORTS | عالم الترفيه والألعاب",
+  "short_name": "E-SPORTS",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+    }
+  ]
+}

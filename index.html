@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1120">
+    <title>E-SPORTS | عالم الترفيه والألعاب</title>
+    <link rel="manifest" href="manifest.json">
+   <link rel="apple-touch-icon" href="images/icon-512.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>E-SPORTS</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home" data-i18n="nav_home">الرئيسية</a>
+                <a href="#zones" data-i18n="nav_zones">الأقسام</a>
+                <a href="#team" data-i18n="nav_team">الإدارة والفريق</a>
+                <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+                <a href="#developer" class="dev-nav-link"><i class="fa-solid fa-code"></i> Ahmedkoriem</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div id="live-status" class="status-badge">
+                    <span class="status-dot"></span>
+                    <span id="status-text">جاري التحقق...</span>
+                </div>
+                <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-label">EN</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-view">
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-tag" data-i18n="hero_tag">وجهتك الأولى للترفيه والألعاب</div>
+                    <h1 data-i18n="hero_title">مبنى <span>E-SPORTS</span> المتكامل للألعاب والترفيه</h1>
+                    <p data-i18n="hero_desc">
+                        استمتع بتجربة ترفيهية متكاملة تجمع كل وسائل المتعة تحت سقف واحد؛ بدءاً من أحدث أجهزة PlayStation 4 وغرف الـ VIP المجهزة بـ PlayStation 5، مروراً بصالة البلياردو الاحترافية ومنطقة ألعاب الأطفال، وحتى ركن الإندومي والماركت المتكامل لكل السناكس والمشروبات.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#zones" class="btn btn-primary" data-i18n="hero_btn_explore">استكشف الأقسام</a>
+                        <a href="https://wa.me/201013272152" target="_blank" class="btn btn-outline">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span data-i18n="hero_btn_book">احجز مكانك الآن</span>
+                        </a>
+                    </div>
+                    <div class="hero-info-strip">
+                        <div class="info-item">
+                            <i class="fa-regular fa-clock"></i>
+                            <span data-i18n="working_hours_short">يوميًا: 3:00 عصراً – 12:00 منتصف الليل</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <img src="images/building.jpeg" alt="واجهة مبنى E-SPORTS" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="zones" class="zones-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="zones_title">أقسام <span>E-SPORTS</span></h2>
+                    <p data-i18n="zones_subtitle">اضغط على أي قسم للدخول لصفحته واستعراض الصور والأسعار والحجز المباشر</p>
+                </div>
+
+                <div class="zones-grid" id="zones-container"></div>
+            </div>
+        </section>
+
+        <section id="team" class="team-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="team_title">الإدارة و<span>فريق العمل</span></h2>
+                    <p data-i18n="team_subtitle">نخبة متميزة لخدمتكم وتنظيم أفضل تجربة لعب وترفيه</p>
+                </div>
+
+                <!-- كروت الإدارة العليا (CEOs) -->
+                <div class="executives-grid">
+                    <!-- CEO 1 -->
+                    <div class="team-card ceo-card">
+                        <div class="ceo-badge" data-i18n="ceo_badge">المدير التنفيذي • CEO</div>
+                        <div class="member-img-box">
+                            <img src="images/ceo.jpeg" alt="مستر علاء نبيل">
+                        </div>
+                        <h3 data-i18n="ceo_name">مستر علاء نبيل</h3>
+                        <p class="member-role" data-i18n="ceo_role">مدير مبنى E-SPORTS</p>
+                        <div class="member-actions">
+                            <a href="tel:01221818871" class="action-icon call" title="اتصال">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>01221818871</span>
+                            </a>
+                            <a href="https://wa.me/201221818871" target="_blank" class="action-icon wa" title="واتساب">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CEO 2 -->
+                    <div class="team-card ceo-card">
+                        <div class="ceo-badge" data-i18n="ceo2_badge">المدير التنفيذي • CEO</div>
+                        <div class="member-img-box">
+                            <img src="images/taha.jpeg" alt="مستر طه مرسي">
+                        </div>
+                        <h3 data-i18n="ceo2_name">مستر طه مرسي</h3>
+                        <p class="member-role" data-i18n="ceo2_role">مدير مبنى E-SPORTS</p>
+                        <div class="member-actions">
+                            <a href="tel:01018558804" class="action-icon call" title="اتصال">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>01018558804</span>
+                            </a>
+                            <a href="https://wa.me/201018558804" target="_blank" class="action-icon wa" title="واتساب">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- كروت فريق العمل -->
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="member-img-box">
+                            <img src="images/ismail.jpeg" alt="إسماعيل خليل">
+                        </div>
+                        <h3 data-i18n="team_1_name">إسماعيل خليل</h3>
+                        <p class="member-role" data-i18n="team_role">فريق العمل والاستقبال</p>
+                        <div class="member-actions">
+                            <a href="tel:01013272152" class="action-icon call">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>01013272152</span>
+                            </a>
+                            <a href="https://wa.me/201013272152" target="_blank" class="action-icon wa">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="member-img-box">
+                            <img src="images/lotfy.jpeg" alt="محمد لطفي">
+                        </div>
+                        <h3 data-i18n="team_2_name">محمد لطفي</h3>
+                        <p class="member-role" data-i18n="team_role">فريق العمل والاستقبال</p>
+                        <div class="member-actions">
+                            <a href="tel:01144019408" class="action-icon call">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>01144019408</span>
+                            </a>
+                            <a href="https://wa.me/201144019408" target="_blank" class="action-icon wa">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="member-img-box">
+                            <img src="images/alaa.jpeg" alt="أحمد علاء">
+                        </div>
+                        <h3 data-i18n="team_3_name">أحمد علاء</h3>
+                        <p class="member-role" data-i18n="team_role">فريق العمل والاستقبال</p>
+                        <div class="member-actions">
+                            <a href="tel:01024574868" class="action-icon call">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>01024574868</span>
+                            </a>
+                            <a href="https://wa.me/201024574868" target="_blank" class="action-icon wa">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="zone-detail-view" class="zone-detail-page hidden">
+        <div class="container">
+            <button id="back-btn" class="back-btn">
+                <i class="fa-solid fa-arrow-right" id="back-arrow"></i>
+                <span data-i18n="back_home">العودة للصفحة الرئيسية</span>
+            </button>
+
+            <div class="detail-card">
+                <div class="detail-gallery">
+                    <img id="detail-main-img" src="" alt="صورة القسم" class="detail-main-image">
+                    <div id="detail-thumbs" class="detail-thumbs"></div>
+                </div>
+
+                <div class="detail-content">
+                    <span id="detail-badge" class="detail-badge"></span>
+                    <h1 id="detail-title"></h1>
+                    <p id="detail-desc" class="detail-description"></p>
+
+                    <div class="pricing-box">
+                        <h3 data-i18n="prices_list_title">قائمة الأسعار والتفاصيل:</h3>
+                        <ul id="detail-prices-list"></ul>
+                    </div>
+
+                    <div class="booking-calculator">
+                        <h3 data-i18n="quick_book_title">احجز أو اطلب الآن عبر واتساب:</h3>
+                        <div class="calc-controls">
+                            <div class="control-group">
+                                <label for="option-select" data-i18n="select_option">اختر النوع / الباقة:</label>
+                                <select id="option-select"></select>
+                            </div>
+                            <div class="control-group">
+                                <label for="qty-input" id="qty-label" data-i18n="select_qty">العدد / الساعات:</label>
+                                <input type="number" id="qty-input" min="1" max="20" value="1">
+                            </div>
+                        </div>
+
+                        <div class="total-bar">
+                            <span data-i18n="total_price">الإجمالي التقديري:</span>
+                            <strong id="total-amount">0 EGP</strong>
+                        </div>
+
+                        <button id="whatsapp-book-btn" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span data-i18n="confirm_wa">إرسال الحجز على واتساب</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>E-SPORTS</span>
+                </div>
+                <p data-i18n="footer_desc">المكان المتكامل لكل عشاق الألعاب والترفيه. نرحب بكم يومياً بأفضل الأجهزة والخدمات.</p>
+            </div>
+
+            <div class="footer-info">
+                <h4 data-i18n="footer_hours_title">مواعيد العمل</h4>
+                <p><i class="fa-regular fa-clock"></i> <span data-i18n="working_hours_full">يوميًا من 3:00 عصراً حتى 12:00 منتصف الليل</span></p>
+            </div>
+
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact_title">تواصل معنا</h4>
+                <a href="tel:01013272152"><i class="fa-solid fa-phone"></i> 01013272152</a>
+                <a href="https://wa.me/201013272152" target="_blank"><i class="fa-brands fa-whatsapp"></i> 01013272152</a>
+                <a href="mailto:Esport1@gmail.com"><i class="fa-regular fa-envelope"></i> Esport1@gmail.com</a>
+            </div>
+        </div>
+
+        <!-- كارت توقيع المطور Ahmedkoriem -->
+        <div id="developer" class="container">
+            <div class="developer-card">
+                <div class="dev-profile">
+                    <img src="images/dev.jpeg" alt="Ahmedkoriem" class="dev-avatar">
+                    <div class="dev-info">
+                        <span class="dev-tag" data-i18n="dev_tag">تصميم وتطوير المنصة • Designed & Developed by</span>
+                        <h4>Ahmedkoriem</h4>
+                        <p class="dev-specialty">VR/AI Engineering</p>
+                    </div>
+                </div>
+                <div class="dev-actions">
+                    <a href="tel:01066335696" class="dev-mail-btn">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>01066335696</span>
+                    </a>
+                    <a href="https://wa.me/201066335696" target="_blank" class="dev-wa-btn" title="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:Koriemmedo@gmail.com" class="dev-mail-btn">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>Koriemmedo@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 E-SPORTS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ebb5f82005a0467abb4ae6e5921e09c7"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
